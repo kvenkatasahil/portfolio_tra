@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kantheti Venkata Sahil — Technical Research Analyst and Associate Team Lead specializing in SQL, Python, Power BI, learning design and training.">
+<title>Kantheti Venkata Sahil | Technical Research Analyst</title>
+<style>
+:root{
+  --bg:#07111f;--panel:#0c1829;--panel2:#101f34;--text:#eef5ff;--muted:#9fb0c5;
+  --line:#20324a;--accent:#5eead4;--accent2:#60a5fa;--white:#fff;
+  --max:1180px;--radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at 80% 0%,#123052 0,transparent 35%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(var(--max),92%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.78);backdrop-filter:blur(18px);border-bottom:1px solid rgba(159,176,197,.12)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.03em}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:25px;font-size:14px;color:var(--muted)}.navlinks a:hover{color:var(--white)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:14px;transition:.2s}
+.btn.primary{background:var(--accent);color:#04201c;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.hero{padding:110px 0 90px}.eyebrow{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(42px,5.5vw,68px);line-height:.98;letter-spacing:-.065em;max-width:900px;margin:18px 0 25px}
+h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-title{font-size:22px;font-weight:750;color:var(--accent);margin:-8px 0 14px;letter-spacing:-.02em}
+.hero-title span{color:var(--muted);padding:0 5px}
+.hero-tagline{font-size:20px;color:var(--muted);max-width:760px}
+.hero-tagline span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+
+.lead{font-size:20px;color:var(--muted);max-width:760px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:65px}.stat{padding:22px;border:1px solid var(--line);background:rgba(12,24,41,.7);border-radius:18px}.stat b{font-size:28px}.stat p{font-size:13px;color:var(--muted);margin-top:4px}
+section{padding:95px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:38px}.sectionhead h2{font-size:42px;letter-spacing:-.045em}.sectionhead p{color:var(--muted);max-width:550px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.card{background:linear-gradient(145deg,rgba(16,31,52,.9),rgba(8,19,34,.9));border:1px solid var(--line);border-radius:var(--radius);padding:30px}.about .card p{color:var(--muted);font-size:17px}.quote{margin-top:22px;padding-left:18px;border-left:2px solid var(--accent);color:var(--text)!important}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill h3{font-size:16px;margin-bottom:13px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;color:#c8d6e7;border:1px solid #29415d;padding:6px 9px;border-radius:999px;background:#0a1626}
+.timeline{display:grid;gap:16px}.role{display:grid;grid-template-columns:220px 1fr;gap:30px}.date{color:var(--accent);font-size:13px;font-weight:800}.role h3{font-size:21px}.company{color:var(--muted);font-size:14px;margin:3px 0 13px}.role ul{padding-left:18px;color:var(--muted)}.role li{margin:7px 0}
+.projects{display:grid;grid-template-columns:1fr;gap:18px}.project{position:relative;overflow:hidden;min-height:280px}.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 0%,rgba(94,234,212,.15),transparent 40%);pointer-events:none}.project .num{color:var(--accent);font-weight:900;font-size:12px}.project h3{font-size:24px;margin:12px 0}.project p{color:var(--muted);font-size:14px}.project .tags{margin-top:22px}.project a{display:inline-block;margin-top:24px;color:var(--accent);font-size:13px;font-weight:800}
+.case{margin-top:18px;background:#091628;border:1px dashed #2a4663;padding:13px;border-radius:12px;font-size:12px;color:#8195ad}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:18px}.edu h3{font-size:20px}.edu p{color:var(--muted);margin-top:5px}.achievement{margin-top:15px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#0a1626}.achievement b{color:var(--accent)}
+.contact{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.contact h2{font-size:50px;line-height:1.05;letter-spacing:-.05em}.contact p{color:var(--muted);margin-top:14px}.contactlinks{display:grid;gap:10px}.contactlinks a{padding:16px;border:1px solid var(--line);border-radius:14px;background:#0a1626}.contactlinks a:hover{border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){
+ .navlinks{display:none}.stats,.skills{grid-template-columns:repeat(2,1fr)}
+ .about,.contact,.edu{grid-template-columns:1fr}.projects{grid-template-columns:1fr}
+ .role{grid-template-columns:1fr;gap:5px}.hero{padding-top:75px}section{padding:70px 0}
+}
+@media(max-width:500px){.stats,.skills{grid-template-columns:1fr}h1{font-size:40px}.sectionhead{display:block}.sectionhead h2{font-size:34px;margin-bottom:10px}.contact h2{font-size:40px}}
+</style>
+</head>
+<body>
+<nav><div class="container navin">
+  <a class="brand" href="#">Sahil<span>.</span></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+  <a class="btn primary" href="mailto:kvenkatasahil@gmail.com">Let's talk ↗</a>
+</div></nav>
+
+<header class="hero"><div class="container">
+  <div class="eyebrow">Technical Research Analyst · Associate Team Lead · Learning Design & Training</div>
+  <h1>KANTHETI VENKATA SAHIL</h1><p class="hero-title">Technical Research Analyst <span>·</span> Associate Team Lead</p><p class="hero-tagline">I turn complex concepts and data into <span>learning outcomes.</span></p>
+  <p class="lead" style="margin-top:8px">Technical Research Analyst and Associate Team Lead with 2+ years of experience in technical research, curriculum design, training delivery, and team operations. I lead learning and technical content initiatives that combine hands-on analytics, strong instructional planning, and measurable learner support.</p>
+  <div class="actions"><a class="btn primary" href="#projects">View my work ↓</a><a class="btn" href="#contact">Get in touch</a></div>
+  <div class="stats">
+    <div class="stat"><b>2+</b><p>Years experience</p></div>
+    <div class="stat"><b>9</b><p>Analysts led</p></div>
+    <div class="stat"><b>11</b><p>Junior analysts mentored</p></div>
+    <div class="stat"><b>10,000+</b><p>Project records analysed</p></div>
+  </div>
+</div></header>
+
+<section id="about"><div class="container">
+ <div class="sectionhead"><h2>About me</h2><p>Strong technical knowledge becomes valuable when it is structured, explained and applied well.</p></div>
+ <div class="about reveal">
+  <div class="card"><p>I build structured learning experiences and technical content across SQL, Python, Power BI and Excel. My work connects instructional planning with hands-on practice, learner assessment, technical accuracy and clear stakeholder coordination.</p><p>I currently lead a team of 9 analysts and oversee operations for IST, Intellipaat's college-based learning vertical. I also design curricula and learning paths, review deliverables, mentor analysts, and resolve learner and customer escalations.</p><p class="quote">Based in Bengaluru, India, with experience spanning curriculum development, training delivery, data analysis and team operations.</p></div>
+  <div class="card"><h3>What I bring</h3><div class="tags" style="margin-top:18px"><span class="tag">Curriculum development</span><span class="tag">Technical research</span><span class="tag">SQL analysis</span><span class="tag">Power BI</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Training delivery</span><span class="tag">Team leadership</span><span class="tag">Stakeholder support</span></div></div>
+ </div>
+</div></section>
+
+<section id="experience"><div class="container">
+ <div class="sectionhead"><h2>Experience</h2><p>Technical research, learning design and team leadership across Intellipaat's education programs.</p></div>
+ <div class="timeline">
+  <div class="card role reveal"><div class="date">MAR 2026 — PRESENT</div><div><h3>Associate Team Lead – Technical Research Analyst</h3><div class="company">Intellipaat Software Solutions Pvt Ltd</div><ul><li>Lead a team of 9 Technical Research Analysts by allocating tasks, balancing workloads, setting priorities and tracking daily progress for on-time delivery.</li><li>Manage operations for IST, Intellipaat's college-based learning vertical, coordinating academic delivery, schedules, learner support and cross-team execution.</li><li>Review deliverables for quality, technical accuracy and process adherence; design curricula, learning paths, lesson plans and schedules.</li><li>Create presentations, exercises and assignments, deliver technical training to students and employees, and resolve escalations to closure.</li></ul></div></div>
+  <div class="card role reveal"><div class="date">AUG 2025 — MAR 2026</div><div><h3>Senior Technical Research Analyst</h3><div class="company">Intellipaat Software Solutions Pvt Ltd</div><ul><li>Researched and developed technical course content, examples and practice activities that simplify complex concepts.</li><li>Trained and mentored 11 junior analysts, reviewed their work and provided feedback to improve team output.</li><li>Validated curriculum for technical accuracy and content gaps, and performed SQL analysis on datasets containing 5,000+ records.</li></ul></div></div>
+  <div class="card role reveal"><div class="date">JUN 2024 — AUG 2025</div><div><h3>Technical Research Analyst</h3><div class="company">Intellipaat Software Solutions Pvt Ltd</div><ul><li>Prepared structured learning content, demonstrations and practice exercises for SQL, Power BI and Excel aligned to learning objectives.</li><li>Delivered hands-on training, resolved technical queries, reviewed practice work and guided learners to completion.</li><li>Supported content reviews, material updates, data preparation and reporting, checking accuracy before release.</li></ul></div></div>
+ </div>
+</div></section>
+
+<section id="skills"><div class="container">
+ <div class="sectionhead"><h2>Toolkit</h2><p>A practical stack for technical research, analysis, learning design and training delivery.</p></div>
+ <div class="skills">
+  <div class="card skill reveal"><h3>Technical</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">MS Excel</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">ETL</span><span class="tag">Data Analysis</span><span class="tag">Reporting</span></div></div>
+  <div class="card skill reveal"><h3>Learning Design</h3><div class="tags"><span class="tag">Curriculum Development</span><span class="tag">Instructional Planning</span><span class="tag">Lesson Planning</span><span class="tag">Learning Content</span><span class="tag">Training Materials</span></div></div>
+  <div class="card skill reveal"><h3>Training & Evaluation</h3><div class="tags"><span class="tag">Student Training</span><span class="tag">Employee Training</span><span class="tag">Hands-on Exercises</span><span class="tag">Learner Assessment</span><span class="tag">Progress Monitoring</span></div></div>
+  <div class="card skill reveal"><h3>Team & Operations</h3><div class="tags"><span class="tag">Team Management</span><span class="tag">Task Allocation</span><span class="tag">Performance Monitoring</span><span class="tag">Quality Checks</span><span class="tag">Academic Operations</span></div></div>
+ </div>
+</div></section>
+
+<section id="projects"><div class="container">
+ <div class="sectionhead"><h2>Selected work</h2><p>An end-to-end sales analytics solution built from disconnected data sources.</p></div>
+ <div class="projects">
+  <article class="card project reveal"><div class="num">01 / POWER BI</div><h3>End-to-End Sales Analytics Dashboard</h3><p>Unified 3+ disconnected sales data sources into one dashboard with ETL pipelines covering 10,000+ transaction records. Built 15+ custom DAX measures and a star schema that improved query performance by 35% with 99.9% data accuracy.</p><p style="margin-top:12px">Identified top-performing regions and underperforming SKUs, helping the sales team drive a 12% revenue improvement in Q3.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">ETL</span><span class="tag">Star Schema</span></div><a href="#contact">Discuss project ↗</a></article>
+ </div>
+</div></section>
+
+<section id="education"><div class="container">
+ <div class="sectionhead"><h2>Education & leadership</h2><p>Strong technical foundation with hands-on community and leadership experience.</p></div>
+ <div class="edu">
+  <div class="card reveal"><div class="eyebrow">2021 — 2025</div><h3 style="margin-top:10px">B.Tech in Computer Science</h3><p>Lovely Professional University</p><p><b style="color:var(--text)">CGPA: 8.98 / 10.0</b></p></div>
+  <div class="card reveal"><div class="achievement"><b>President — United Nations Youth Community, LPU</b><br><span style="color:var(--muted)">Led a 200+ member community and organized 5 events.</span></div><div class="achievement"><b>Class Representative</b><br><span style="color:var(--muted)">Facilitated academic communication and represented 60+ peers.</span></div></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="container">
+ <div class="contact card reveal">
+  <div><div class="eyebrow">Let's connect</div><h2>Have a learning or<br><span style="color:var(--accent)">analytics challenge?</span></h2><p>I'm open to opportunities in technical research, learning design, training and team leadership. Bengaluru, India.</p></div>
+  <div class="contactlinks">
+   <a href="mailto:kvenkatasahil@gmail.com">✉ kvenkatasahil@gmail.com</a>
+   <a href="tel:+919912881550">☎ +91 9912881550</a>
+  <a href="https://www.linkedin.com/in/kantheti-venkata-sahil/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+   <a href="javascript:window.print()">↳ Print / Save as PDF</a>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="container" style="display:flex;justify-content:space-between;width:100%"><span>© 2026 K. Venkata Sahil</span><span>Built for data-driven opportunities.</span></div></footer>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+</script>
+</body></html>
